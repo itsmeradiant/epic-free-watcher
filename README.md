@@ -35,8 +35,8 @@ Last updated: 2025-04-20
 <!-- BEGIN_GAMES_TABLE -->
 | 🎮 Game | 🗓️ Duration | 🔗 Link |
 |--------|--------------|---------|
-| Mystery Game 2 - Holiday Sale 2026 | 2026-12-17 → 2026-12-18 | [Store Page](https://store.epicgames.com/en-US/p/holidaysale-mysterygame2-2026) |
-| Skull and Bones Deluxe Edition | 2026-12-10 → 2026-12-17 | [Store Page](https://store.epicgames.com/en-US/p/holidaysale-mysterygame1-2026) |
+| My Time at Sandrock | 2026-12-17 → 2026-12-18 | [Store Page](https://store.epicgames.com/en-US/p/holidaysale-mysterygame2-2026) |
+| Mystery Game 3 - Holiday Sale 2026 | 2026-12-18 → 2026-12-19 | [Store Page](https://store.epicgames.com/en-US/p/holidaysale-mysterygame3-2026) |
 
 <!-- END_GAMES_TABLE -->
 
