@@ -35,8 +35,7 @@ Last updated: 2025-04-20
 <!-- BEGIN_GAMES_TABLE -->
 | 🎮 Game | 🗓️ Duration | 🔗 Link |
 |--------|--------------|---------|
-| Sea of Stars: Sunset Edition | 2026-12-24 → 2026-12-25 | [Store Page](https://store.epicgames.com/en-US/p/holidaysale-mysterygame9-2026) |
-| Mystery Game 10 - Holiday Sale 2026 | 2026-12-25 → 2026-12-26 | [Store Page](https://store.epicgames.com/en-US/p/holidaysale-mysterygame10-2026) |
+| PAYDAY 3 | 2026-12-31 → 2027-01-07 | [Store Page](https://store.epicgames.com/en-US/p/holidaysale-mysterygame16-2026) |
 
 <!-- END_GAMES_TABLE -->
 
